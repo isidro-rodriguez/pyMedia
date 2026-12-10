@@ -140,8 +140,8 @@ class UserError(BadParameter):
         """
         if self.param_hint is not None:
             param_hint = self.param_hint
-        elif self.param is not None and self.ctx is not None:
-            param_hint = self.param.get_error_hint(self.ctx)
+        elif self.param is not None:
+            param_hint = self.param.get_error_hint()
         else:
             return _("Invalid value: %(message)s") % {"message": self.message}
 
