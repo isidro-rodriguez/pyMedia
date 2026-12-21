@@ -28,7 +28,7 @@ dev = [
     "pytest-cov>=7.1.0",
     "ruff>=0.17.7",
     "techsical>=0.5.0",
-    "ty>=0.0.84",
+    "ty>=1.5.0",
     "zstandard>=0.26.0",
 ]
 
